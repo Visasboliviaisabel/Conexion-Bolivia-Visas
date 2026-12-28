@@ -30,7 +30,7 @@ export type NationalityPageTemplates = {
 const es: NationalityPageTemplates = {
   metaTitleTravel: "Viaje a Bolivia — {country} | Conexión Bolivia",
   metaTitleVisa: "Visa Bolivia — {country} | Conexión Bolivia",
-  h1Visa: "Visa para Bolivia para viajeros de {country}",
+  h1Visa: "Visa para Bolivia: viajeros de {country}",
   h1Travel: "Viajeros de {country}: no necesitas visa para Bolivia",
   entryRequirementsTitle: "Requisitos de entrada para ciudadanos de {country}",
   entryRequirements: [
