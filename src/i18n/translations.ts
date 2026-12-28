@@ -241,7 +241,7 @@ export const translations: Record<Locale, BaseTranslations> = {
       contact: {
         title: "Contact | Bolivia Visa Cusco – Conexión Bolivia",
         description:
-          "Contact us via WhatsApp or email form. Office located in front of the Bolivian Consulate in Cusco.",
+          "Contact us via WhatsApp or email form. Office located across from the Bolivian Consulate in Cusco.",
       },
     },
     nav: { home: "Home", services: "Services", contact: "Contact" },
@@ -256,7 +256,7 @@ export const translations: Record<Locale, BaseTranslations> = {
       highlights: [
         "Fast and efficient processing",
         "Personalized guidance for tourists",
-        "Located in front of the consulate",
+        "Located across from the consulate",
       ],
       requirementsTitle: "Requirements to get your Bolivia visa in Cusco",
       requirements: [
@@ -284,7 +284,7 @@ export const translations: Record<Locale, BaseTranslations> = {
       gallery: {
         entrance: {
           alt: "Group of travelers in front of the Visas Bolivia office in Cusco",
-          caption: "Our Cusco office, in front of the consulate",
+          caption: "Our Cusco office, across from the consulate",
         },
         happy: {
           alt: "Satisfied customers at the Conexión Bolivia office with their visas",
@@ -309,7 +309,7 @@ export const translations: Record<Locale, BaseTranslations> = {
         { q: "Do I need a Bolivian visa?", a: "It depends on your nationality. Many travelers do. Message us on WhatsApp with your passport details and we’ll confirm within minutes, or use the visa checker on the homepage." },
         { q: "Can I get a Bolivia visa in Cusco?", a: "Yes. Our office is across from the Bolivian Consulate in Cusco — the most convenient option if you’re heading to Salar de Uyuni." },
         { q: "What services do you offer?", a: "Bolivia visa assistance, work and student visas, and document delivery." },
-        { q: "Where are you located?", a: "In front of the Bolivian Consulate in Cusco, Clorinda Matto de Turner 308." },
+        { q: "Where are you located?", a: "Across from the Bolivian Consulate in Cusco, Clorinda Matto de Turner 308." },
         { q: "How long does it take?", a: "Same-day processing is possible. With documents sent ahead, pickup takes about 10 minutes." },
         { q: "What do I need?", a: "Requirements vary by visa type, but generally passport, photo, itinerary, hotel booking, and bank statement." },
       ],
@@ -329,7 +329,7 @@ export const translations: Record<Locale, BaseTranslations> = {
       formSuccess: "Thank you! We'll get back to you soon.",
       formError: "Something went wrong. Please try WhatsApp instead.",
       locationTitle: "Location",
-      locationText: "In front of the Bolivian Consulate in Cusco",
+      locationText: "Across from the Bolivian Consulate in Cusco",
       hoursTitle: "Hours",
       hoursWeekdays: "Monday–Friday: 8:00 AM – 7:00 PM",
       hoursWeekends: "Saturday & Sunday: emergencies only, by WhatsApp appointment",

@@ -443,7 +443,7 @@ if (!siteFeatures.showTours && (pageType === "cusco" || pageType === "bolivia"))
           <aside class="contact-sidebar">
             <div class="card">
               <h3>{t.contact.locationTitle}</h3>
-              <p>{t.contact.locationText}</p>
+              <p><a href={localePath(locale, "consulate")}>{t.contact.locationText}</a></p>
               <p>{business.address.full}</p>
               <p><a href={`tel:${business.phone}`}>{business.phone}</a></p>
               <p><a href={`mailto:${business.email}`}>{business.email}</a></p>

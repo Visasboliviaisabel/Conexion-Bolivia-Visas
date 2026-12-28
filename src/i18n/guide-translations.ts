@@ -122,12 +122,12 @@ export const guideContent: Record<Locale, GuideContent> = {
     title: "Complete guide: Bolivia visa in Cusco",
     subtitle: "Everything you need to know before visiting Salar de Uyuni",
     intro:
-      "Thousands of travelers from China, Indonesia, India, Serbia, Ukraine, and other countries pass through Cusco on their way to Bolivia. This guide answers the most common questions about getting your visa quickly and safely at our office, directly in front of the Bolivian Consulate.",
+      "Thousands of travelers from China, Indonesia, India, Serbia, Ukraine, and other countries pass through Cusco on their way to Bolivia. This guide answers the most common questions about getting your visa quickly and safely at our office, directly across from the Bolivian Consulate.",
     stepsTitle: "How to get your visa in 4 steps",
     steps: [
       { title: "Contact us on WhatsApp", text: "Message us with your nationality and travel dates. We'll confirm if you need a visa and which documents to prepare." },
       { title: "Prepare your documents", text: "Valid passport, photo, itinerary, hotel reservation, proof of funds, and yellow fever vaccination if required." },
-      { title: "Visit our Cusco office", text: "We're located at Clorinda Matto de Turner 308, in front of the Bolivian Consulate. If you send documents ahead, pickup takes ~10 minutes." },
+      { title: "Visit our Cusco office", text: "We're located at Clorinda Matto de Turner 308, across from the Bolivian Consulate. If you send documents ahead, pickup takes ~10 minutes." },
       { title: "Receive your visa and travel to Bolivia", text: "With your visa ready, continue to Salar de Uyuni, La Paz, or the Bolivian altiplano without border delays." },
     ],
     faqTitle: "Frequently asked questions about the Bolivia visa",

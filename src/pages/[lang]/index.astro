@@ -10,6 +10,7 @@ import NationalityLinks from "../../components/NationalityLinks.astro";
 import { localeList, localePath } from "../../i18n/config";
 import type { Locale } from "../../i18n/config";
 import { getTranslations } from "../../i18n/translations";
+import { consulateContent } from "../../i18n/consulate-translations";
 
 export function getStaticPaths() {
   return localeList.map((lang) => ({ params: { lang } }));
@@ -49,6 +50,7 @@ const reviews = reviewsData as GoogleReviewsData;
         <ul class="list-check">
           {t.home.requirements.map((item) => <li>{item}</li>)}
         </ul>
+        <p><a href={localePath(locale, "consulate")}>{consulateContent[locale].guideCallout} →</a></p>
       </div>
       <div class="split-image-wrap split-image-wrap--landscape">
         <img src="/images/salar-sunset.png" alt="Tour vehicle on the Salar de Uyuni salt flats with sky reflection, Bolivia" loading="lazy" width="638" height="480" />
