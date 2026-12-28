@@ -42,6 +42,15 @@ function getIntlDisplayNames(tag: string): Intl.DisplayNames {
   return displayNames;
 }
 
+/**
+ * Names travelers actually use where Intl gives a long formal one
+ * (e.g. "中國香港特別行政區" → "香港").
+ */
+const SHORT_NAMES: Record<string, Partial<Record<Locale, string>>> = {
+  HK: { zh: "中国香港", "zh-tw": "香港" },
+  MO: { zh: "中国澳门", "zh-tw": "澳門" },
+};
+
 function intlCountryName(tag: string, code: string, fallback: string): string {
   try {
     return getIntlDisplayNames(tag).of(code) ?? fallback;
@@ -61,6 +70,9 @@ export function getCountryDisplayName(
 ): string {
   if (locale === "es") return names.nameEs;
   if (locale === "en") return names.nameEn;
+
+  const short = SHORT_NAMES[code]?.[locale];
+  if (short) return short;
 
   const tag = INTL_TAGS[locale];
   return intlCountryName(tag, code, names.nameEn);
