@@ -4,6 +4,10 @@ import { extraNationalityPageTemplates } from "./nationality-page-extra-locales"
 export type NationalityPageTemplates = {
   metaTitleTravel: string;
   metaTitleVisa: string;
+  /** Page heading when the country needs a visa. */
+  h1Visa: string;
+  /** Page heading when the country needs no visa. */
+  h1Travel: string;
   entryRequirementsTitle: string;
   entryRequirements: string[];
   visaRequirementsTitle: string;
@@ -26,6 +30,8 @@ export type NationalityPageTemplates = {
 const es: NationalityPageTemplates = {
   metaTitleTravel: "Viaje a Bolivia — {country} | Conexión Bolivia",
   metaTitleVisa: "Visa Bolivia — {country} | Conexión Bolivia",
+  h1Visa: "Visa para Bolivia para viajeros de {country}",
+  h1Travel: "Viajeros de {country}: no necesitas visa para Bolivia",
   entryRequirementsTitle: "Requisitos de entrada para ciudadanos de {country}",
   entryRequirements: [
     "Pasaporte vigente (mínimo 6 meses de validez)",
@@ -100,6 +106,8 @@ const es: NationalityPageTemplates = {
 const en: NationalityPageTemplates = {
   metaTitleTravel: "Bolivia Travel — {country} | Conexión Bolivia",
   metaTitleVisa: "Bolivia Visa — {country} | Conexión Bolivia",
+  h1Visa: "Bolivia Visa for Travelers from {country}",
+  h1Travel: "Travelers from {country}: No Visa Needed for Bolivia",
   entryRequirementsTitle: "Entry requirements for {country} citizens",
   entryRequirements: [
     "Valid passport (minimum 6 months validity)",

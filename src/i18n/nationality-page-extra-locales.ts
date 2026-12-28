@@ -6,6 +6,8 @@ export const extraNationalityPageTemplates: Partial<
   zh: {
     metaTitleTravel: "玻利维亚旅行 — {country} | Conexión Bolivia",
     metaTitleVisa: "玻利维亚签证 — {country} | Conexión Bolivia",
+    h1Visa: "{country}旅客的玻利维亚签证",
+    h1Travel: "{country}旅客：去玻利维亚无需签证",
     entryRequirementsTitle: "{country} 公民入境要求",
     entryRequirements: [
       "有效护照（至少6个月有效期）",
@@ -57,6 +59,8 @@ export const extraNationalityPageTemplates: Partial<
   "zh-tw": {
     metaTitleTravel: "玻利維亞旅行 — {country} | Conexión Bolivia",
     metaTitleVisa: "玻利維亞簽證 — {country} | Conexión Bolivia",
+    h1Visa: "{country}旅客的玻利維亞簽證",
+    h1Travel: "{country}旅客：去玻利維亞免簽證",
     entryRequirementsTitle: "{country} 公民入境要求",
     entryRequirements: [
       "有效護照（至少6個月有效期）",
@@ -108,6 +112,8 @@ export const extraNationalityPageTemplates: Partial<
   ar: {
     metaTitleTravel: "السفر إلى بوليفيا — {country} | Conexión Bolivia",
     metaTitleVisa: "تأشيرة بوليفيا — {country} | Conexión Bolivia",
+    h1Visa: "تأشيرة بوليفيا للمسافرين من {country}",
+    h1Travel: "المسافرون من {country}: لا حاجة إلى تأشيرة لبوليفيا",
     entryRequirementsTitle: "متطلبات الدخول لمواطني {country}",
     entryRequirements: [
       "جواز سفر ساري (6 أشهر على الأقل)",
@@ -159,6 +165,8 @@ export const extraNationalityPageTemplates: Partial<
   he: {
     metaTitleTravel: "נסיעות לבוליביה — {country} | Conexión Bolivia",
     metaTitleVisa: "ויזה לבוליביה — {country} | Conexión Bolivia",
+    h1Visa: "ויזה לבוליביה למטיילים מ{country}",
+    h1Travel: "מטיילים מ{country}: אין צורך בוויזה לבוליביה",
     entryRequirementsTitle: "דרישות כניסה לאזרחי {country}",
     entryRequirements: [
       "דרכון בתוקף (לפחות 6 חודשים)",
@@ -210,6 +218,8 @@ export const extraNationalityPageTemplates: Partial<
   pt: {
     metaTitleTravel: "Viagem à Bolívia — {country} | Conexión Bolivia",
     metaTitleVisa: "Visto Bolívia — {country} | Conexión Bolivia",
+    h1Visa: "{country}: visto para a Bolívia",
+    h1Travel: "{country}: sem necessidade de visto para a Bolívia",
     entryRequirementsTitle: "Requisitos de entrada para cidadãos de {country}",
     entryRequirements: [
       "Passaporte válido (mínimo 6 meses)",
@@ -261,6 +271,8 @@ export const extraNationalityPageTemplates: Partial<
   ru: {
     metaTitleTravel: "Путешествие в Боливию — {country} | Conexión Bolivia",
     metaTitleVisa: "Виза в Боливию — {country} | Conexión Bolivia",
+    h1Visa: "{country}: виза в Боливию",
+    h1Travel: "{country}: виза в Боливию не нужна",
     entryRequirementsTitle: "Требования для въезда — граждане {country}",
     entryRequirements: [
       "Действующий паспорт (минимум 6 месяцев)",
@@ -312,6 +324,8 @@ export const extraNationalityPageTemplates: Partial<
   id: {
     metaTitleTravel: "Perjalanan ke Bolivia — {country} | Conexión Bolivia",
     metaTitleVisa: "Visa Bolivia — {country} | Conexión Bolivia",
+    h1Visa: "Visa Bolivia untuk Pelancong dari {country}",
+    h1Travel: "Pelancong dari {country}: Tidak Perlu Visa ke Bolivia",
     entryRequirementsTitle: "Persyaratan masuk untuk warga {country}",
     entryRequirements: [
       "Paspor valid (minimal 6 bulan)",
@@ -363,6 +377,8 @@ export const extraNationalityPageTemplates: Partial<
   uk: {
     metaTitleTravel: "Подорож до Болівії — {country} | Conexión Bolivia",
     metaTitleVisa: "Віза до Болівії — {country} | Conexión Bolivia",
+    h1Visa: "{country}: віза до Болівії",
+    h1Travel: "{country}: віза до Болівії не потрібна",
     entryRequirementsTitle: "Вимоги для в'їзду — громадяни {country}",
     entryRequirements: [
       "Дійсний закордонний паспорт (мінімум 6 місяців)",
@@ -414,6 +430,8 @@ export const extraNationalityPageTemplates: Partial<
   sr: {
     metaTitleTravel: "Putovanje u Boliviju — {country} | Conexión Bolivia",
     metaTitleVisa: "Viza za Boliviju — {country} | Conexión Bolivia",
+    h1Visa: "{country}: viza za Boliviju",
+    h1Travel: "{country}: viza za Boliviju nije potrebna",
     entryRequirementsTitle: "Uslovi ulaska za državljane {country}",
     entryRequirements: [
       "Važeći pasoš (minimum 6 meseci)",
@@ -465,6 +483,8 @@ export const extraNationalityPageTemplates: Partial<
   hi: {
     metaTitleTravel: "बोलीविया यात्रा — {country} | Conexión Bolivia",
     metaTitleVisa: "बोलीविया वीज़ा — {country} | Conexión Bolivia",
+    h1Visa: "{country} के यात्रियों के लिए बोलीविया वीज़ा",
+    h1Travel: "{country} के यात्री: बोलीविया के लिए वीज़ा की ज़रूरत नहीं",
     entryRequirementsTitle: "{country} नागरिकों के लिए प्रवेश आवश्यकताएँ",
     entryRequirements: [
       "वैध पासपोर्ट (न्यूनतम 6 महीने)",
