@@ -286,16 +286,16 @@ if (!siteFeatures.showTours && (pageType === "cusco" || pageType === "bolivia"))
         <div class="grid-3" style="margin-top: 1.5rem;">
           <article class="card">
             <h2 style="font-size: 1.35rem;">{consulate.consulateCardTitle}</h2>
-            <p><strong>{consulate.addressLabel}:</strong> {business.consulate.address}</p>
-            <p><strong>{t.contact.hoursTitle}:</strong> {consulate.consulateHours}</p>
-            <p><strong>{consulate.phoneLabel}:</strong> <a href={`tel:${business.consulate.phone.replace(/\s/g, "")}`}>{business.consulate.phone}</a></p>
+            <p><strong>{consulate.addressLabel}</strong><br />{business.consulate.address}</p>
+            <p><strong>{t.contact.hoursTitle}</strong><br />{consulate.consulateHours}</p>
+            <p><strong>{consulate.phoneLabel}</strong><br /><a href={`tel:${business.consulate.phone.replace(/\s/g, "")}`}>{business.consulate.phone}</a></p>
             <p>{consulate.hoursTip}</p>
           </article>
           <article class="card">
             <h2 style="font-size: 1.35rem;">{consulate.officeCardTitle}</h2>
             <p>{consulate.officeText}</p>
-            <p><strong>{consulate.addressLabel}:</strong> {business.address.full}</p>
-            <p><strong>{t.contact.hoursTitle}:</strong> {t.contact.hoursWeekdays}<br />{t.contact.hoursWeekends}</p>
+            <p><strong>{consulate.addressLabel}</strong><br />{business.address.full}</p>
+            <p><strong>{t.contact.hoursTitle}</strong><br />{t.contact.hoursWeekdays}<br />{t.contact.hoursWeekends}</p>
             <p>
               <a class="button button-secondary" href={business.mapsUrl} target="_blank" rel="noopener noreferrer">
                 {t.contact.directionsCta}
