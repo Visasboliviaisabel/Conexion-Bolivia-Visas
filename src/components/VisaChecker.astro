@@ -7,7 +7,7 @@ import {
   getCountryDisplayName,
   sortCountriesByDisplayName,
 } from "../i18n/country-display-names";
-import { nationalityPath } from "../data/nationalities";
+import { nationalityPath, getNationalityIdForCountry } from "../data/nationalities";
 import type { NationalityId } from "../data/nationalities";
 import { business } from "../data/business";
 import { siteFeatures } from "../data/site-features";
@@ -27,10 +27,10 @@ const sortedCountries = sortCountriesByDisplayName(data.countries, locale);
 
 const nationalityLinks = Object.fromEntries(
   sortedCountries
-    .filter((country) => country.nationalityId)
+    .filter((country) => getNationalityIdForCountry(country))
     .map((country) => [
       country.code,
-      nationalityPath(locale, country.nationalityId as NationalityId),
+      nationalityPath(locale, getNationalityIdForCountry(country) as NationalityId),
     ]),
 );
 
@@ -40,7 +40,7 @@ const clientCountries = sortedCountries.map((country) => ({
   nameEn: country.nameEn,
   nameEs: country.nameEs,
   group: country.group,
-  nationalityId: country.nationalityId ?? null,
+  nationalityId: getNationalityIdForCountry(country) ?? null,
 }));
 
 const chinaContactUrl = `${localePath(locale, "contact")}#wechat`;

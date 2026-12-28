@@ -40,6 +40,11 @@ const VALID_NATIONALITIES = new Set([
   "israel",
   "brazil",
   "russia",
+  "taiwan",
+  "hongkong",
+  "malaysia",
+  "thailand",
+  "vietnam",
 ]);
 
 const DEFAULT_OFFICIAL_URL =

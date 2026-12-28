@@ -8,7 +8,12 @@ export type NationalityId =
   | "ukraine"
   | "israel"
   | "brazil"
-  | "russia";
+  | "russia"
+  | "taiwan"
+  | "hongkong"
+  | "malaysia"
+  | "thailand"
+  | "vietnam";
 
 export const nationalityList: NationalityId[] = [
   "india",
@@ -19,6 +24,11 @@ export const nationalityList: NationalityId[] = [
   "israel",
   "brazil",
   "russia",
+  "taiwan",
+  "hongkong",
+  "malaysia",
+  "thailand",
+  "vietnam",
 ];
 
 export const nationalitySlugs: Record<NationalityId, Record<Locale, string>> = {
@@ -133,6 +143,76 @@ export const nationalitySlugs: Record<NationalityId, Record<Locale, string>> = {
     id: "bolivia-visa-russian-citizens",
     uk: "bolivia-visa-russian-citizens",
     sr: "bolivia-visa-russian-citizens",
+  },
+  taiwan: {
+    es: "visa-bolivia-ciudadanos-taiwaneses",
+    en: "bolivia-visa-taiwanese-citizens",
+    hi: "bolivia-visa-taiwanese-citizens",
+    zh: "玻利维亚签证-台湾旅客",
+    "zh-tw": "玻利維亞簽證-台灣旅客",
+    ar: "bolivia-visa-taiwanese-citizens",
+    he: "bolivia-visa-taiwanese-citizens",
+    pt: "bolivia-visa-taiwanese-citizens",
+    ru: "bolivia-visa-taiwanese-citizens",
+    id: "bolivia-visa-taiwanese-citizens",
+    uk: "bolivia-visa-taiwanese-citizens",
+    sr: "bolivia-visa-taiwanese-citizens",
+  },
+  hongkong: {
+    es: "visa-bolivia-hong-kong",
+    en: "bolivia-visa-hong-kong-passport",
+    hi: "bolivia-visa-hong-kong-passport",
+    zh: "玻利维亚签证-香港旅客",
+    "zh-tw": "玻利維亞簽證-香港旅客",
+    ar: "bolivia-visa-hong-kong-passport",
+    he: "bolivia-visa-hong-kong-passport",
+    pt: "bolivia-visa-hong-kong-passport",
+    ru: "bolivia-visa-hong-kong-passport",
+    id: "bolivia-visa-hong-kong-passport",
+    uk: "bolivia-visa-hong-kong-passport",
+    sr: "bolivia-visa-hong-kong-passport",
+  },
+  malaysia: {
+    es: "visa-bolivia-ciudadanos-malasios",
+    en: "bolivia-visa-malaysian-citizens",
+    hi: "bolivia-visa-malaysian-citizens",
+    zh: "bolivia-visa-malaysian-citizens",
+    "zh-tw": "bolivia-visa-malaysian-citizens",
+    ar: "bolivia-visa-malaysian-citizens",
+    he: "bolivia-visa-malaysian-citizens",
+    pt: "bolivia-visa-malaysian-citizens",
+    ru: "bolivia-visa-malaysian-citizens",
+    id: "bolivia-visa-malaysian-citizens",
+    uk: "bolivia-visa-malaysian-citizens",
+    sr: "bolivia-visa-malaysian-citizens",
+  },
+  thailand: {
+    es: "visa-bolivia-ciudadanos-tailandeses",
+    en: "bolivia-visa-thai-citizens",
+    hi: "bolivia-visa-thai-citizens",
+    zh: "bolivia-visa-thai-citizens",
+    "zh-tw": "bolivia-visa-thai-citizens",
+    ar: "bolivia-visa-thai-citizens",
+    he: "bolivia-visa-thai-citizens",
+    pt: "bolivia-visa-thai-citizens",
+    ru: "bolivia-visa-thai-citizens",
+    id: "bolivia-visa-thai-citizens",
+    uk: "bolivia-visa-thai-citizens",
+    sr: "bolivia-visa-thai-citizens",
+  },
+  vietnam: {
+    es: "visa-bolivia-ciudadanos-vietnamitas",
+    en: "bolivia-visa-vietnamese-citizens",
+    hi: "bolivia-visa-vietnamese-citizens",
+    zh: "bolivia-visa-vietnamese-citizens",
+    "zh-tw": "bolivia-visa-vietnamese-citizens",
+    ar: "bolivia-visa-vietnamese-citizens",
+    he: "bolivia-visa-vietnamese-citizens",
+    pt: "bolivia-visa-vietnamese-citizens",
+    ru: "bolivia-visa-vietnamese-citizens",
+    id: "bolivia-visa-vietnamese-citizens",
+    uk: "bolivia-visa-vietnamese-citizens",
+    sr: "bolivia-visa-vietnamese-citizens",
   },
 };
 
@@ -258,6 +338,106 @@ export function getNationalityLabel(id: NationalityId, locale: Locale): string {
       uk: "Росія",
       sr: "Rusija",
     },
+    taiwan: {
+      es: "Taiwán",
+      en: "Taiwan",
+      hi: "ताइवान",
+      zh: "台湾",
+      "zh-tw": "台灣",
+      ar: "تايوان",
+      he: "טייוואן",
+      pt: "Taiwan",
+      ru: "Тайвань",
+      id: "Taiwan",
+      uk: "Тайвань",
+      sr: "Tajvan",
+    },
+    hongkong: {
+      es: "Hong Kong",
+      en: "Hong Kong",
+      hi: "हांगकांग",
+      zh: "中国香港",
+      "zh-tw": "香港",
+      ar: "هونغ كونغ",
+      he: "הונג קונג",
+      pt: "Hong Kong",
+      ru: "Гонконг",
+      id: "Hong Kong",
+      uk: "Гонконг",
+      sr: "Hongkong",
+    },
+    malaysia: {
+      es: "Malasia",
+      en: "Malaysia",
+      hi: "मलेशिया",
+      zh: "马来西亚",
+      "zh-tw": "馬來西亞",
+      ar: "ماليزيا",
+      he: "מלזיה",
+      pt: "Malásia",
+      ru: "Малайзия",
+      id: "Malaysia",
+      uk: "Малайзія",
+      sr: "Malezija",
+    },
+    thailand: {
+      es: "Tailandia",
+      en: "Thailand",
+      hi: "थाईलैंड",
+      zh: "泰国",
+      "zh-tw": "泰國",
+      ar: "تايلاند",
+      he: "תאילנד",
+      pt: "Tailândia",
+      ru: "Таиланд",
+      id: "Thailand",
+      uk: "Таїланд",
+      sr: "Tajland",
+    },
+    vietnam: {
+      es: "Vietnam",
+      en: "Vietnam",
+      hi: "वियतनाम",
+      zh: "越南",
+      "zh-tw": "越南",
+      ar: "فيتنام",
+      he: "וייטנאם",
+      pt: "Vietnã",
+      ru: "Вьетнам",
+      id: "Vietnam",
+      uk: "В’єтнам",
+      sr: "Vijetnam",
+    },
   };
   return labels[id][locale];
+}
+
+/**
+ * Country code for each nationality page. Used as a fallback link between a
+ * page and its row in the visa-groups sheet, so a page keeps following the
+ * sheet's visa group even when the sheet's "guia_especial" column is empty.
+ */
+export const nationalityCountryCodes: Record<NationalityId, string> = {
+  india: "IN",
+  china: "CN",
+  indonesia: "ID",
+  serbia: "RS",
+  ukraine: "UA",
+  israel: "IL",
+  brazil: "BR",
+  russia: "RU",
+  taiwan: "TW",
+  hongkong: "HK",
+  malaysia: "MY",
+  thailand: "TH",
+  vietnam: "VN",
+};
+
+/** Nationality page for a country: the sheet's guia_especial value first, then the country code. */
+export function getNationalityIdForCountry(country: {
+  code: string;
+  nationalityId?: NationalityId;
+}): NationalityId | undefined {
+  if (country.nationalityId) return country.nationalityId;
+  return nationalityList.find((id) => nationalityCountryCodes[id] === country.code);
 }

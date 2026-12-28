@@ -541,7 +541,9 @@ const russia: NationalityLocaleMap = {
   },
 };
 
-const allNationalityContent: Record<NationalityId, NationalityLocaleMap> = {
+// Legacy hand-written copy for the first 8 pages; pages are now built from
+// nationality-page-templates.ts, so newer nationalities have no entry here.
+const allNationalityContent: Partial<Record<NationalityId, NationalityLocaleMap>> = {
   india,
   china,
   indonesia,
@@ -552,9 +554,12 @@ const allNationalityContent: Record<NationalityId, NationalityLocaleMap> = {
   russia,
 };
 
-export function getNationalityContent(locale: Locale, id: NationalityId): NationalityContent {
+export function getNationalityContent(
+  locale: Locale,
+  id: NationalityId,
+): NationalityContent | undefined {
   const map = allNationalityContent[id];
-  return map[locale] ?? map.es ?? map.en;
+  return map ? (map[locale] ?? map.es ?? map.en) : undefined;
 }
 
 export const nationalityNavLabel: Record<Locale, string> = {
