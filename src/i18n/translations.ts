@@ -231,12 +231,12 @@ export const translations: Record<Locale, BaseTranslations> = {
       home: {
         title: "Bolivia Visa in Cusco | Do I Need a Bolivian Visa? – Conexión Bolivia",
         description:
-          "Do you need a Bolivian visa? Fast same-day Bolivia visa help in Cusco, Peru, opposite the consulate. Perfect for Salar de Uyuni travelers.",
+          "Do you need a Bolivian visa? Fast same-day Bolivia visa help in Cusco, Peru, across from the consulate. Perfect for Salar de Uyuni travelers.",
       },
       services: {
         title: "Bolivia Visa Cusco Services | Tourist, Work & Student – Conexión Bolivia",
         description:
-          "Need a Bolivia visa in Cusco? Tourist, work, and student visa assistance opposite the Bolivian Consulate, plus document delivery.",
+          "Need a Bolivia visa in Cusco? Tourist, work, and student visa assistance across from the Bolivian Consulate, plus document delivery.",
       },
       contact: {
         title: "Contact | Bolivia Visa Cusco – Conexión Bolivia",
@@ -247,7 +247,7 @@ export const translations: Record<Locale, BaseTranslations> = {
     nav: { home: "Home", services: "Services", contact: "Contact" },
     home: {
       eyebrow: "Conexión Bolivia – Mara Isabel",
-      title: "Bolivia Visa in Cusco, Opposite the Bolivian Consulate",
+      title: "Bolivia Visa in Cusco, Right Across from the Bolivian Consulate",
       subtitle: "Your Bolivia visa — fast and secure",
       heroText:
         "Do you need a Bolivian visa? Get your Bolivia visa quickly and safely from Cusco. We guide you step by step at the consulate so you travel without errors or delays — ideal for travelers heading to the Salar de Uyuni and southern Bolivia.",
@@ -307,7 +307,7 @@ export const translations: Record<Locale, BaseTranslations> = {
       faqTitle: "Frequently asked questions",
       faqs: [
         { q: "Do I need a Bolivian visa?", a: "It depends on your nationality. Many travelers do. Message us on WhatsApp with your passport details and we’ll confirm within minutes, or use the visa checker on the homepage." },
-        { q: "Can I get a Bolivia visa in Cusco?", a: "Yes. Our office is opposite the Bolivian Consulate in Cusco — the most convenient option if you’re heading to Salar de Uyuni." },
+        { q: "Can I get a Bolivia visa in Cusco?", a: "Yes. Our office is across from the Bolivian Consulate in Cusco — the most convenient option if you’re heading to Salar de Uyuni." },
         { q: "What services do you offer?", a: "Bolivia visa assistance, work and student visas, and document delivery." },
         { q: "Where are you located?", a: "In front of the Bolivian Consulate in Cusco, Clorinda Matto de Turner 308." },
         { q: "How long does it take?", a: "Same-day processing is possible. With documents sent ahead, pickup takes about 10 minutes." },
