@@ -18,8 +18,8 @@ export const heTranslations = {
   },
   nav: { home: "בית", services: "שירותים", contact: "צור קשר" },
   home: {
-    eyebrow: "ויזות לבוליביה בקוסקו",
-    title: "Conexión Bolivia – Mara Isabel",
+    eyebrow: "Conexión Bolivia – Mara Isabel",
+    title: "ויזה לבוליביה בקוסקו, מול הקונסוליה הבוליביאנית",
     subtitle: "הויזה שלך לבוליביה — מהירה ובטוחה",
     heroText:
       "קבלו ויזה לבוליביה במהירות ובביטחון מקוסקו. אנחנו מלווים אתכם צעד אחר צעד מול הקונסוליה, כדי שתטיילו בלי טעויות ובלי עיכובים — מושלם לנוסעים ל-Salar de Uyuni ולדרום בוליביה.",

@@ -85,7 +85,9 @@ const alternateLinks = localeList.map((loc) => ({
   href: new URL(resolvePagePath(loc), Astro.site).href,
 }));
 
-const xDefault = new URL(resolvePagePath("es"), Astro.site).href;
+// Most visa clients are international travelers, so search engines should
+// default to the English version when no language matches.
+const xDefault = new URL(resolvePagePath("en"), Astro.site).href;
 const ogImage = new URL(ogImagePath ?? business.ogImage.path, Astro.site).href;
 const resolvedOgWidth = ogImageWidth ?? business.ogImage.width;
 const resolvedOgHeight = ogImageHeight ?? business.ogImage.height;
@@ -93,10 +95,15 @@ const resolvedOgAlt = ogImageAlt ?? business.ogImage.alt;
 
 const structuredData = {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
+  "@type": ["LocalBusiness", "TravelAgency"],
+  "@id": new URL("/#business", Astro.site).href,
   name: business.name,
+  // Matches the Google Business Profile name so Google ties the site to the Maps listing.
+  alternateName: "Visas Bolivia en Cusco - Conexión Bolivia (Mara Isabel)",
   description: meta.description,
-  url: Astro.site?.href,
+  url: new URL(localePath(locale, "home"), Astro.site).href,
+  hasMap: business.mapsUrl,
+  areaServed: { "@type": "City", name: "Cusco" },
   image: ogImage,
   telephone: business.phone,
   email: business.email,

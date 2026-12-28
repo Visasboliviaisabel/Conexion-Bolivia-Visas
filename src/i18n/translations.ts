@@ -129,8 +129,8 @@ export const translations: Record<Locale, BaseTranslations> = {
     },
     nav: { home: "Inicio", services: "Servicios", contact: "Contacto" },
     home: {
-      eyebrow: "Visas Bolivia en Cusco",
-      title: "Conexión Bolivia – Mara Isabel",
+      eyebrow: "Conexión Bolivia – Mara Isabel",
+      title: "Visa para Bolivia en Cusco, frente al Consulado",
       subtitle: "Tu visa para Bolivia, rápida y segura",
       heroText:
         "¿Necesitas visa para Bolivia? Gestiona tu visa boliviana de forma rápida y segura desde Cusco. Te guiamos paso a paso frente al consulado para que viajes sin errores ni demoras — ideal para quienes visitan el Salar de Uyuni y el sur de Bolivia.",
@@ -246,8 +246,8 @@ export const translations: Record<Locale, BaseTranslations> = {
     },
     nav: { home: "Home", services: "Services", contact: "Contact" },
     home: {
-      eyebrow: "Bolivia Visas in Cusco",
-      title: "Conexión Bolivia – Mara Isabel",
+      eyebrow: "Conexión Bolivia – Mara Isabel",
+      title: "Bolivia Visa in Cusco, Opposite the Bolivian Consulate",
       subtitle: "Your Bolivia visa — fast and secure",
       heroText:
         "Do you need a Bolivian visa? Get your Bolivia visa quickly and safely from Cusco. We guide you step by step at the consulate so you travel without errors or delays — ideal for travelers heading to the Salar de Uyuni and southern Bolivia.",
@@ -360,8 +360,8 @@ export const translations: Record<Locale, BaseTranslations> = {
     },
     nav: { home: "首页", services: "服务", contact: "联系" },
     home: {
-      eyebrow: "库斯科玻利维亚签证",
-      title: "Conexión Bolivia – Mara Isabel",
+      eyebrow: "Conexión Bolivia – Mara Isabel",
+      title: "在库斯科办理玻利维亚签证，就在领事馆对面",
       subtitle: "玻利维亚签证 — 快速安全",
       heroText:
         "在库斯科快速安全地办理玻利维亚签证。我们在领事馆逐步指导您，避免错误和延误 — 非常适合前往乌尤尼盐沼和南玻利维亚的旅行者。",
@@ -465,8 +465,8 @@ export const translations: Record<Locale, BaseTranslations> = {
     },
     nav: { home: "首頁", services: "服務", contact: "聯絡" },
     home: {
-      eyebrow: "庫斯科玻利維亞簽證",
-      title: "Conexión Bolivia – Mara Isabel",
+      eyebrow: "Conexión Bolivia – Mara Isabel",
+      title: "在庫斯科辦理玻利維亞簽證，就在領事館對面",
       subtitle: "玻利維亞簽證 — 快速安全",
       heroText:
         "在庫斯科快速安全地辦理玻利維亞簽證。我們在領事館逐步指導您，避免錯誤和延誤 — 非常適合前往烏尤尼鹽沼和南玻利維亞的旅行者。",
@@ -570,8 +570,8 @@ export const translations: Record<Locale, BaseTranslations> = {
     },
     nav: { home: "الرئيسية", services: "الخدمات", contact: "اتصل بنا" },
     home: {
-      eyebrow: "تأشيرات بوليفيا في كوسكو",
-      title: "Conexión Bolivia – Mara Isabel",
+      eyebrow: "Conexión Bolivia – Mara Isabel",
+      title: "تأشيرة بوليفيا في كوسكو، مقابل القنصلية البوليفية",
       subtitle: "تأشيرة بوليفيا — سريعة وآمنة",
       heroText:
         "احصل على تأشيرة بوليفيا بسرعة وأمان من كوسكو. نرشدك خطوة بخطوة أمام القنصلية لتسافر دون أخطاء أو تأخير — مثالي للمسافرين إلى سالار دي أيويوني وجنوب بوليفيا.",
@@ -676,8 +676,8 @@ export const translations: Record<Locale, BaseTranslations> = {
     },
     nav: { home: "Início", services: "Serviços", contact: "Contato" },
     home: {
-      eyebrow: "Vistos Bolívia em Cusco",
-      title: "Conexión Bolivia – Mara Isabel",
+      eyebrow: "Conexión Bolivia – Mara Isabel",
+      title: "Visto para a Bolívia em Cusco, em frente ao Consulado",
       subtitle: "Seu visto para a Bolívia — rápido e seguro",
       heroText:
         "Obtenha seu visto para a Bolívia de forma rápida e segura em Cusco. Orientamos você passo a passo no consulado para viajar sem erros ou atrasos — ideal para quem vai ao Salar de Uyuni e ao sul da Bolívia.",
@@ -788,8 +788,8 @@ export const translations: Record<Locale, BaseTranslations> = {
     },
     nav: { home: "Главная", services: "Услуги", contact: "Контакты" },
     home: {
-      eyebrow: "Визы в Боливию в Куско",
-      title: "Conexión Bolivia – Mara Isabel",
+      eyebrow: "Conexión Bolivia – Mara Isabel",
+      title: "Виза в Боливию в Куско — напротив консульства Боливии",
       subtitle: "Ваша виза в Боливию — быстро и надёжно",
       heroText:
         "Оформите визу в Боливию быстро и безопасно из Куско. Мы сопровождаем вас шаг за шагом у консульства — идеально для путешественников на Салар-де-Уюни и юг Боливии.",
@@ -902,8 +902,8 @@ export const translations: Record<Locale, BaseTranslations> = {
     },
     nav: { home: "Beranda", services: "Layanan", contact: "Kontak" },
     home: {
-      eyebrow: "Visa Bolivia di Cusco",
-      title: "Conexión Bolivia – Mara Isabel",
+      eyebrow: "Conexión Bolivia – Mara Isabel",
+      title: "Visa Bolivia di Cusco, di Depan Konsulat Bolivia",
       subtitle: "Visa Bolivia Anda — cepat dan aman",
       heroText:
         "Urus visa Bolivia dengan cepat dan aman dari Cusco, Peru. Kami membimbing Anda langkah demi langkah di depan konsulat agar perjalanan bebas hambatan — ideal untuk wisatawan menuju Salar de Uyuni dan selatan Bolivia.",
@@ -1019,8 +1019,8 @@ export const translations: Record<Locale, BaseTranslations> = {
     },
     nav: { home: "Головна", services: "Послуги", contact: "Контакти" },
     home: {
-      eyebrow: "Віза в Болівію в Куско",
-      title: "Conexión Bolivia – Mara Isabel",
+      eyebrow: "Conexión Bolivia – Mara Isabel",
+      title: "Віза в Болівію в Куско — навпроти консульства Болівії",
       subtitle: "Ваша віза в Болівію — швидко та надійно",
       heroText:
         "Оформіть візу в Болівію швидко та безпечно з Куско, Перу. Ми супроводжуємо вас крок за кроком біля консульства, щоб подорож пройшла без помилок і затримок — ідеально для мандрівників на Салар-де-Уюні та південь Болівії.",
@@ -1136,8 +1136,8 @@ export const translations: Record<Locale, BaseTranslations> = {
     },
     nav: { home: "Početna", services: "Usluge", contact: "Kontakt" },
     home: {
-      eyebrow: "Viza Bolivija u Kusku",
-      title: "Conexión Bolivia – Mara Isabel",
+      eyebrow: "Conexión Bolivia – Mara Isabel",
+      title: "Viza za Boliviju u Kusku, preko puta konzulata Bolivije",
       subtitle: "Vaša viza za Boliviju — brzo i sigurno",
       heroText:
         "Rešite vizu za Boliviju brzo i sigurno iz Kuska, Peru. Vodimo vas korak po korak ispred konzulata da putujete bez grešaka i kašnjenja — idealno za putnike ka Salar de Uyuni i južnoj Boliviji.",
