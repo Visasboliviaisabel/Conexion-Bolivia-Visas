@@ -31,6 +31,12 @@ export const business = {
     wechatId: "VisasBoliviaCusco",
     wechatQrImage: "/images/wechat-qr-code.png",
   },
+  /** Bolivian Consulate in Cusco, from Bolivia's Ministry of Foreign Affairs. */
+  consulate: {
+    address: "Av. Oswaldo Baca #101 (esq. Clorinda Matto de Turner), Barrio Magisterio 1ra Etapa, Cusco",
+    phone: "+51 84 231845",
+    sourceUrl: "https://consulados.cancilleria.gob.bo/cusco/contactos/",
+  },
   formAction: "https://api.web3forms.com/submit",
   web3formsAccessKey: "ee0574ab-ee6c-40fa-8ddc-767d969e9e03",
   ogImage: {

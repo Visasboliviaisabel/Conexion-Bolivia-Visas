@@ -12,7 +12,7 @@ export type Locale =
   | "sr"
   | "hi";
 
-export type PageKey = "home" | "services" | "contact" | "guide" | "tours";
+export type PageKey = "home" | "services" | "contact" | "guide" | "tours" | "consulate";
 
 export type TravelStory = "index" | "tips" | "discover" | "cusco" | "bolivia";
 
@@ -41,6 +41,7 @@ export const locales: Record<
     slugs: {
       services: "servicios",
       contact: "contacto",
+      consulate: "consulado-bolivia-cusco",
       guide: "guia",
       tours: "viajes",
       tips: "consejos-viaje",
@@ -57,6 +58,7 @@ export const locales: Record<
     slugs: {
       services: "services",
       contact: "contact",
+      consulate: "bolivian-consulate-cusco",
       guide: "guide",
       tours: "travel",
       tips: "travel-tips",
@@ -73,6 +75,7 @@ export const locales: Record<
     slugs: {
       services: "services",
       contact: "contact",
+      consulate: "bolivian-consulate-cusco",
       guide: "guide",
       tours: "travel",
       tips: "travel-tips",
@@ -89,6 +92,7 @@ export const locales: Record<
     slugs: {
       services: "services",
       contact: "contact",
+      consulate: "bolivian-consulate-cusco",
       guide: "guide",
       tours: "travel",
       tips: "travel-tips",
@@ -105,6 +109,7 @@ export const locales: Record<
     slugs: {
       services: "services",
       contact: "contact",
+      consulate: "bolivian-consulate-cusco",
       guide: "guide",
       tours: "travel",
       tips: "travel-tips",
@@ -121,6 +126,7 @@ export const locales: Record<
     slugs: {
       services: "services",
       contact: "contact",
+      consulate: "bolivian-consulate-cusco",
       guide: "guide",
       tours: "travel",
       tips: "travel-tips",
@@ -137,6 +143,7 @@ export const locales: Record<
     slugs: {
       services: "servicos",
       contact: "contato",
+      consulate: "consulado-bolivia-cusco",
       guide: "guia",
       tours: "viagens",
       tips: "dicas-viagem",
@@ -153,6 +160,7 @@ export const locales: Record<
     slugs: {
       services: "uslugi",
       contact: "kontakt",
+      consulate: "bolivian-consulate-cusco",
       guide: "gid",
       tours: "puteshestviya",
       tips: "sovety-puteshestviyam",
@@ -169,6 +177,7 @@ export const locales: Record<
     slugs: {
       services: "layanan",
       contact: "kontak",
+      consulate: "bolivian-consulate-cusco",
       guide: "panduan",
       tours: "perjalanan",
       tips: "tips-perjalanan",
@@ -185,6 +194,7 @@ export const locales: Record<
     slugs: {
       services: "posluhy",
       contact: "kontakt",
+      consulate: "bolivian-consulate-cusco",
       guide: "posibnyk",
       tours: "podorozhi",
       tips: "porady-mandrivnykam",
@@ -201,6 +211,7 @@ export const locales: Record<
     slugs: {
       services: "usluge",
       contact: "kontakt",
+      consulate: "bolivian-consulate-cusco",
       guide: "vodic",
       tours: "putovanja",
       tips: "saveti-za-put",
@@ -217,6 +228,7 @@ export const locales: Record<
     slugs: {
       services: "services",
       contact: "contact",
+      consulate: "bolivian-consulate-cusco",
       guide: "guide",
       tours: "travel",
       tips: "travel-tips",

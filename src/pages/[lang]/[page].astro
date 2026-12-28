@@ -14,6 +14,7 @@ import { isChinaLocale } from "../../i18n/china-translations";
 import { getTranslations } from "../../i18n/translations";
 import { business } from "../../data/business";
 import { siteFeatures } from "../../data/site-features";
+import { consulateContent } from "../../i18n/consulate-translations";
 
 export function getStaticPaths() {
   const paths: {
@@ -27,7 +28,8 @@ export function getStaticPaths() {
         | "tips"
         | "discover"
         | "cusco"
-        | "bolivia";
+        | "bolivia"
+        | "consulate";
     };
   }[] = [];
 
@@ -64,6 +66,10 @@ export function getStaticPaths() {
       params: { lang, page: locales[lang].slugs.contact },
       props: { pageType: "contact" },
     });
+    paths.push({
+      params: { lang, page: locales[lang].slugs.consulate },
+      props: { pageType: "consulate" },
+    });
   }
 
   return paths;
@@ -72,6 +78,7 @@ export function getStaticPaths() {
 const locale = Astro.params.lang as Locale;
 const { pageType } = Astro.props;
 const t = getTranslations(locale);
+const consulate = consulateContent[locale];
 
 // Tour pages are switched off: send old links to the Viajes page instead.
 if (!siteFeatures.showTours && (pageType === "cusco" || pageType === "bolivia")) {
@@ -165,6 +172,14 @@ if (!siteFeatures.showTours && (pageType === "cusco" || pageType === "bolivia"))
       </div>
     </section>
 
+    <section class="section">
+      <div class="container">
+        <a class="card" style="display: block; text-decoration: none;" href={localePath(locale, "consulate")}>
+          <strong>{consulate.guideCallout} →</strong>
+        </a>
+      </div>
+    </section>
+
     <NationalityLinks locale={locale} />
 
     <section class="section section-alt">
@@ -254,6 +269,104 @@ if (!siteFeatures.showTours && (pageType === "cusco" || pageType === "bolivia"))
       coverWidth={820}
       coverHeight={500}
     />
+  </I18nLayout>
+) : pageType === "consulate" ? (
+  <I18nLayout locale={locale} page="consulate" faqSchema={consulate.faqs}>
+    <section class="hero hero--subpage">
+      <div class="container">
+        <p class="eyebrow">{consulate.eyebrow}</p>
+        <h1>{consulate.title}</h1>
+        <p class="lead">{consulate.subtitle}</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="lead">{consulate.intro}</p>
+        <div class="grid-3" style="margin-top: 1.5rem;">
+          <article class="card">
+            <h2 style="font-size: 1.35rem;">{consulate.consulateCardTitle}</h2>
+            <p><strong>{consulate.addressLabel}:</strong> {business.consulate.address}</p>
+            <p><strong>{t.contact.hoursTitle}:</strong> {consulate.consulateHours}</p>
+            <p><strong>{consulate.phoneLabel}:</strong> <a href={`tel:${business.consulate.phone.replace(/\s/g, "")}`}>{business.consulate.phone}</a></p>
+            <p>{consulate.hoursTip}</p>
+          </article>
+          <article class="card">
+            <h2 style="font-size: 1.35rem;">{consulate.officeCardTitle}</h2>
+            <p>{consulate.officeText}</p>
+            <p><strong>{consulate.addressLabel}:</strong> {business.address.full}</p>
+            <p><strong>{t.contact.hoursTitle}:</strong> {t.contact.hoursWeekdays}<br />{t.contact.hoursWeekends}</p>
+            <p>
+              <a class="button button-secondary" href={business.mapsUrl} target="_blank" rel="noopener noreferrer">
+                {t.contact.directionsCta}
+              </a>
+            </p>
+          </article>
+        </div>
+        <p style="margin-top: 1rem; font-size: 0.9rem; color: #64748b;">
+          <a href={business.consulate.sourceUrl} target="_blank" rel="noopener noreferrer">{consulate.sourceNote}</a>
+        </p>
+        <iframe
+          class="map-embed"
+          style="margin-top: 1rem;"
+          src={business.mapsEmbed}
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title={consulate.consulateCardTitle}
+        />
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2>{t.home.requirementsTitle}</h2>
+        <ul class="list-check">
+          {t.home.requirements.map((item) => <li>{item}</li>)}
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>{t.guide.stepsTitle}</h2>
+        <div class="grid-3" style="margin-top: 1.5rem;">
+          {t.guide.steps.map((step, i) => (
+            <article class="card">
+              <p class="eyebrow">{i + 1}</p>
+              <h3>{step.title}</h3>
+              <p>{step.text}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2>{consulate.faqTitle}</h2>
+        {consulate.faqs.map((faq) => (
+          <div class="card faq-item">
+            <h3>{faq.q}</h3>
+            <p>{faq.a}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container whatsapp-banner">
+        <h2>{t.guide.ctaTitle}</h2>
+        <p>{t.guide.ctaText}</p>
+        <div class="button-row">
+          <ContactPrimaryButton
+            locale={locale}
+            whatsappLabel={t.home.ctaWhatsapp}
+            wechatLabel={t.china?.ctaWechat ?? t.home.ctaWhatsapp}
+          />
+        </div>
+      </div>
+    </section>
   </I18nLayout>
 ) : (
   <I18nLayout locale={locale} page="contact">

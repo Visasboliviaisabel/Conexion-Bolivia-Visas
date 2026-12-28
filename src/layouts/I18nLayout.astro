@@ -5,6 +5,7 @@ import { getTranslations } from "../i18n/translations";
 import { tipsMeta, cuscoToursMeta, boliviaToursMeta } from "../i18n/tours-translations";
 import { siteFeatures } from "../data/site-features";
 import { discoverMeta } from "../i18n/discover-translations";
+import { consulateContent } from "../i18n/consulate-translations";
 import { getNationalityPageContent } from "../i18n/nationality-page-content";
 import { nationalityPath } from "../data/nationalities";
 import type { NationalityId } from "../data/nationalities";
@@ -63,6 +64,7 @@ function resolveMeta(): { title: string; description: string } {
       description: tipsMeta[locale].description,
     };
   }
+  if (page === "consulate") return consulateContent[locale].meta;
   if (page === "home") return t.meta.home;
   return t.meta[page];
 }
@@ -259,6 +261,7 @@ const faqStructuredData = faqSchema
           <strong>{business.name}</strong>
           <p>{t.footer.tagline}</p>
           <p class="footer-address">{business.address.full}</p>
+          <p><a href={localePath(locale, "consulate")}>{consulateContent[locale].linkLabel}</a></p>
         </div>
         <div>
           <p><a href={business.whatsappUrl} target="_blank" rel="noopener noreferrer">{business.phone}</a></p>
